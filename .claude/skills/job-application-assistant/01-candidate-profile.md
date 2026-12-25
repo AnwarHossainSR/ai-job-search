@@ -17,6 +17,7 @@ framework_version: 1.2.0
 - **Portfolio:** https://anwarportfolio.vercel.app
 - **Status:** Employed, Software Development Engineer II at Craftsmen Ltd. (since May 2024)
 - **Constraints:** Open to remote work, on-site or hybrid work in Dhaka, and relocation to any country where the employer provides relocation support
+- **Role preference:** Node.js/TypeScript roles over Python-first roles. Python as a second language is fine.
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".

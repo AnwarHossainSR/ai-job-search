@@ -41,9 +41,10 @@ These match the strongest and most desired career direction.
 ```
 senior full stack engineer
 full stack developer
-backend engineer
 node.js developer
-python backend developer
+node.js backend engineer
+typescript backend engineer
+nestjs developer
 ```
 
 #### WebSearch-only (`site:` fallback)
@@ -53,7 +54,7 @@ site:linkedin.com/jobs "senior full stack engineer" remote
 site:linkedin.com/jobs "full stack" "node.js" Dhaka Bangladesh
 site:bdjobs.com "full stack" Dhaka
 site:himalayas.app "full stack engineer" "node.js"
-site:weworkremotely.com "backend" "node.js" OR "python"
+site:weworkremotely.com "backend" "node.js" OR "typescript"
 site:relocate.me "full stack" OR "backend" "node.js"
 ```
 
@@ -74,7 +75,7 @@ serverless engineer
 
 ```
 site:linkedin.com/jobs "serverless" "AWS" engineer remote
-site:linkedin.com/jobs "AWS Lambda" "node.js" OR "python" remote
+site:linkedin.com/jobs "AWS Lambda" "node.js" OR "typescript" remote
 site:himalayas.app "serverless" "AWS"
 site:relocate.me "AWS" "serverless"
 ```

@@ -93,6 +93,7 @@ Gate in 04-job-evaluation.md; /setup asks. -->
 ### What Excites You
 <!-- What motivates you professionally -->
 - Serverless architecture on AWS, and continuing to specialize in it
+- Node.js/TypeScript backend work, preferred over Python-first roles
 - Working with innovative product teams (stated in CV)
 
 ### Target Sectors

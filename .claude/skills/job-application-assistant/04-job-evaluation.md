@@ -115,12 +115,13 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- Work as a senior full-stack or backend engineer on an innovative product team
+- Work as a senior full-stack or backend engineer on an innovative product team, mainly in Node.js/TypeScript
 - Keep specializing in AWS serverless architecture
 - Move into an international role, remotely or through relocation
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: Designing and building serverless systems on AWS
+- Tasks that energize: Designing and building serverless systems on AWS; Node.js/TypeScript backend work
+- Stack preference: the candidate prefers Node.js over Python. Score Career Alignment lower (about 40-50) when Python is the main language and Node.js is absent. Python as a second language is fine.
 - Tasks that drain: Not provided yet
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
