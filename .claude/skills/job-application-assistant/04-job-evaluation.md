@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** AWS serverless (Lambda, API Gateway, DynamoDB, SQS, SNS, Cognito, S3), Node.js/Express.js, TypeScript/JavaScript, Python, React.js/Next.js, REST and GraphQL APIs, Terraform, CI/CD with GitHub Actions
+**Moderate match areas:** Docker, Kubernetes, ECS, PHP/Laravel, Django, Vue.js, PostgreSQL, MySQL, MongoDB, Redis, AWS Media Services; Go, FastAPI, Kafka and RabbitMQ (listed skills, depth not confirmed)
+**Weak match areas:** Azure and GCP, Java/Spring, C#/.NET, Angular, native mobile development, ML/AI engineering (none of these are on the profile)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Full-stack web development, Node.js/Python backend development, AWS cloud and serverless engineering, SaaS dashboards
+**Moderate:** Cloud/platform engineering, video streaming engineering, DevOps, e-commerce and logistics systems
+**Entry-level:** People management, data engineering, site reliability engineering
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -97,9 +97,11 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Remote, and open to people living in Bangladesh: PASS
+- On-site or hybrid in Dhaka: PASS
+- Requires relocation, and the employer provides relocation or visa support: PASS (any country, subject to the Eligibility Gate)
+- Requires relocation, and the posting is silent on support: FLAG (ask the employer)
+- Remote, but restricted to residents of another country or region ("US only", "EU only"): FAIL unless the employer also sponsors relocation
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -113,19 +115,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Work as a senior full-stack or backend engineer on an innovative product team
+- Keep specializing in AWS serverless architecture
+- Move into an international role, remotely or through relocation
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: Designing and building serverless systems on AWS
+- Tasks that drain: Not provided yet
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently employed; salary baseline and notice period not provided yet
+- **Flexibility**: Based in Dhaka (UTC+6); acceptable time zone overlap not provided yet, so flag roles that need fixed US hours
+- **Professional development**: Deeper AWS serverless architecture
 
 ### 6. Salary Benchmark (Optional)
 

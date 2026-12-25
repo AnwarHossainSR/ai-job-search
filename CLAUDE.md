@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Anwar Hossain Sarker
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Anwar Hossain Sarker, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,21 +16,22 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Anwar Hossain Sarker
+- **Location:** Dhaka, Bangladesh (open to remote work, on-site or hybrid work in Dhaka, and relocation to any country where the employer provides relocation support)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Bangla | Native |
+  | English | Fluent |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed, Software Development Engineer II at Craftsmen Ltd. (since May 2024)
+- **LinkedIn headline:** not provided (the CV headline is "Senior Full Stack Engineer")
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +39,71 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** Bangladesh: citizen, no sponsorship needed; every other country: requires sponsorship
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **BSc in Computer Science** (2018-2021) - American International University-Bangladesh (AIUB), Dhaka
+  - CGPA: 3.92 / 4.00
+- **Higher Secondary Certificate (HSC)** (2016) - Ideal College Dhaka
+  - GPA: 5.00 / 5.00
+- **Secondary School Certificate (SSC)** (2014) - Adarsho School, Bogra
+  - GPA: 5.00 / 5.00
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Development Engineer II, Full Stack** (May 2024 - Present) - **Craftsmen Ltd.** (Dhaka, Bangladesh)
+  - Built a production SaaS data visualization platform with React.js and Highcharts
+  - Architected AWS infrastructure (ECS, Elastic Beanstalk, Lambda, API Gateway, Cognito, DynamoDB, S3), provisioned with Terraform
+  - Designed and deployed a Video-on-Demand system on AWS Media Services
+  - Built serverless microservices in Node.js, Express.js and Python on SQS, SNS and Lambda triggers
+  - Built CI/CD with GitHub Actions and the Serverless Framework, cutting release cycle time by approximately 40%
+- **Software Engineer, Full Stack** (August 2021 - May 2024) - **BJIT Group Ltd.** (Dhaka, Bangladesh)
+  - Delivered 10+ full-stack web applications across e-commerce, logistics and enterprise domains
+  - Designed REST and GraphQL APIs for web and mobile clients
+  - Led AWS adoption initiatives, with Docker containers and Kubernetes orchestration
+  - Best Employee of the Year 2023
+- **Junior Software Engineer** (March 2021 - August 2021) - **Annonlab** (Dhaka, Bangladesh)
+  - Developed and maintained web applications with JavaScript, jQuery, PHP and Laravel
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** AWS serverless (Lambda, API Gateway, DynamoDB, SQS, SNS, Cognito, S3, Serverless Framework), Node.js, Express.js, TypeScript, JavaScript, Python, React.js, Next.js, REST and GraphQL API design
+- **Secondary:** Terraform, GitHub Actions CI/CD, Docker, Kubernetes, ECS, Elastic Beanstalk, RDS, CloudFront, PHP/Laravel, Django, FastAPI, Vue.js, Go, PostgreSQL, MySQL, MongoDB, Redis, Firebase, Kafka, RabbitMQ
+- **Domain:** SaaS analytics and data visualization, video-on-demand streaming, e-commerce, logistics, enterprise web applications
+- **Software:** Git, GitHub, JIRA, Trello, Postman, VS Code, Linux, Highcharts, TailwindCSS, Redux
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None provided
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Best Employee of the Year - BJIT Group Ltd. (2023)
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **End-to-end ownership** - work spans frontend, backend, infrastructure and release pipelines *[Inferred from CV]*
+- **Sustained delivery** - 10+ applications and an employee award at BJIT *[Inferred from CV]*
+- **Strengths:** Technical breadth, cloud architecture, automation *[Inferred from CV]*
+- **Growth areas:** Not provided yet
+- **Thrives in:** Not provided yet
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Serverless architecture on AWS, and continuing to specialize in it
+- Working with innovative product teams (stated in CV)
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- SaaS and cloud-native product companies: no target companies named yet
+- Video streaming and media technology: no target companies named yet
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- None stated yet (ask before treating anything as a deal-breaker)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

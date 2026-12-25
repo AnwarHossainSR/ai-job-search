@@ -16,26 +16,35 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+The CV supports the Action lines below. Each **NEEDS YOU** note marks a detail only the candidate can supply. Do not invent it, and do not use an example in an interview pack until its notes are resolved.
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Video-on-Demand system at Craftsmen (system design on AWS)
+**S:** NEEDS YOU: who needed the video platform, and what existed before?
+**T:** Design and deploy a VOD content delivery system. NEEDS YOU: your part versus the team's.
+**A:** Used AWS Media Services to build the encoding, storage and adaptive streaming pipelines.
+**R:** The system was deployed. NEEDS YOU: scale, such as videos, viewers, cost or start-up time.
+**Use for:** "Describe a system you designed", "Tell me about a complex AWS project"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. CI/CD and Terraform at Craftsmen (automation)
+**S:** NEEDS YOU: how were releases and environments handled before, and what went wrong?
+**T:** Make deployments reproducible and releases faster.
+**A:** Provisioned all cloud environments with Terraform and built pipelines with GitHub Actions and the Serverless Framework.
+**R:** Release cycle time fell by approximately 40%, with less environment drift. NEEDS YOU: the before and after figures.
+**Use for:** "Tell me about a process you improved", "How do you handle deployments?"
+
+### 3. Cloud adoption at BJIT (technical leadership)
+**S:** NEEDS YOU: which product or team, and why move to AWS then?
+**T:** Lead cloud adoption initiatives on AWS.
+**A:** Containerized services with Docker and orchestrated workloads with Kubernetes.
+**R:** Improved scalability and fault isolation. NEEDS YOU: a figure or a concrete before and after.
+**Use for:** "Tell me about a time you led an initiative", "How have you influenced a team's technical direction?"
+
+### 4. SaaS data visualization platform at Craftsmen (full-stack delivery)
+**S:** NEEDS YOU: who were the enterprise users, and what decision did the dashboards support?
+**T:** Build a production analytics platform with real-time data rendering.
+**A:** Built the dashboards with React.js and Highcharts. NEEDS YOU: the hardest performance or design problem, and how you solved it.
+**R:** The platform is in production. NEEDS YOU: users, data volume or performance.
+**Use for:** "Walk me through a project end to end", "Describe a difficult technical problem"
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
@@ -45,7 +54,8 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 > [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
 
 ### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+> For Azure or GCP: "My cloud work has been on AWS, where I've built with Lambda, ECS, DynamoDB and Terraform. The architecture principles carry over, and Terraform supports other clouds too. I'd need to learn the provider's own services."
+> For any other gap: name it plainly, bridge to the closest real experience, and say how you would close it.
 
 ### "Where do you see yourself in 5 years?"
 > [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]

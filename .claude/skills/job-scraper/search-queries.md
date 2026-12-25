@@ -8,15 +8,18 @@
 
 The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
 
-**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
+**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. The queries below are in English only, because tech roles in the target markets are mostly advertised in English. Add Bangla queries if Dhaka results are thin. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **linkedin.com/jobs** - LinkedIn job listings (Bangladesh / Dhaka, and remote worldwide); also covered by the community `linkedin-search` CLI once installed
+- **bdjobs.com** - general job board for Bangladesh
+- **himalayas.app** - remote jobs; also covered by the community `himalayas-search` CLI once installed
+- **weworkremotely.com** - remote jobs
+- **relocate.me** - tech jobs with relocation support
+
+These boards are defaults. The candidate has not named preferred boards or target companies yet.
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
@@ -29,91 +32,103 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Full-stack and backend product engineering
 
-These match your strongest and most desired career direction.
+These match the strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+senior full stack engineer
+full stack developer
+backend engineer
+node.js developer
+python backend developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "senior full stack engineer" remote
+site:linkedin.com/jobs "full stack" "node.js" Dhaka Bangladesh
+site:bdjobs.com "full stack" Dhaka
+site:himalayas.app "full stack engineer" "node.js"
+site:weworkremotely.com "backend" "node.js" OR "python"
+site:relocate.me "full stack" OR "backend" "node.js"
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: AWS and serverless engineering
 
-These match your domain expertise.
+These match the specialization the candidate wants to keep building.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+aws serverless
+aws developer
+aws lambda
+serverless engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "serverless" "AWS" engineer remote
+site:linkedin.com/jobs "AWS Lambda" "node.js" OR "python" remote
+site:himalayas.app "serverless" "AWS"
+site:relocate.me "AWS" "serverless"
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Cloud platform and video streaming engineering
 
-Adjacent roles you could pivot into.
+Adjacent roles the candidate could pivot into.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+cloud engineer
+platform engineer
+video streaming engineer
+terraform aws
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "platform engineer" "AWS" "Terraform" remote
+site:linkedin.com/jobs "cloud engineer" "AWS" Dhaka OR remote
+site:linkedin.com/jobs "video streaming" engineer "AWS"
+site:himalayas.app "platform engineer" "AWS"
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Broader software engineering
 
-Wider net for general technical roles.
+Wider net for general software roles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+software engineer
+react developer
+next.js developer
+laravel developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "software engineer" "React" "AWS" remote
+site:bdjobs.com "software engineer" Dhaka
+site:relocate.me "software engineer" "React"
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+The candidate lives in Dhaka, Bangladesh (UTC+6). Classify each result:
+- **Ideal:** remote, and open to people living in Bangladesh or worldwide
+- **Acceptable:** on-site or hybrid in Dhaka; or any country where the employer offers relocation or visa support
+- **Borderline (keep and flag):** relocation roles silent on visa support; remote roles that do not say which countries they hire from; roles needing fixed hours far from UTC+6
+- **Too far (exclude):** remote roles limited to residents of another country or region ("US only", "EU only"); on-site roles abroad that refuse sponsorship
 
 ## Language Filter
 

@@ -8,47 +8,39 @@ framework_version: 1.0.0
 <!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+No formal assessment is on file for Anwar Hossain Sarker, and the self-assessment questions are still open. Entries marked *[Inferred from CV]* come from the work history only. Review them before relying on them. For anything marked "Not provided yet", ask the candidate and do not guess.
 
 ## Core Behavioral Drives
 
-| Drive | Level | Meaning |
-|-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+Not assessed.
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **End-to-end ownership:** Has worked across frontend, backend, cloud infrastructure and release pipelines on the same products. *[Inferred from CV]*
+- **Automating repeatable work:** Moved environments to Terraform and releases to CI/CD pipelines. *[Inferred from CV]*
+- **Sustained delivery:** Delivered 10+ applications at BJIT and was named Best Employee of the Year 2023. *[Inferred from CV]*
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Open to remote, hybrid and on-site work
+- Experienced in Agile squads *[Inferred from CV]*
+- Preferred environment, energy drains and decision style: Not provided yet
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- Not provided yet
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- End-to-end ownership, "you build it, you run it" *[Inferred from CV]*
+- Automation, infrastructure as code, continuous delivery *[Inferred from CV]*
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- Not provided yet
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Not provided yet
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Show ownership through a concrete build, such as the VOD system or the Terraform and CI/CD work, not through adjectives.
+- **CV:** Breadth from React to AWS infrastructure, with serverless as the specialization.
+- **Interviews:** The four examples in `07-interview-prep.md`, once the candidate has filled in the missing details.
+- **Don't overstate:** People management or formal team-lead experience. The CV shows technical leadership on initiatives only.

@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Anwar Hossain Sarker - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Anwar Hossain}{Sarker}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Dhaka, Bangladesh}{}{}
+\phone[mobile]{+880-1729-532097}
+\email{anwarmahedisr@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/anwarsr}{\nolinkurl{https://linkedin.com/in/anwarsr}}\\\href{https://github.com/AnwarHossainSR}{\nolinkurl{https://github.com/AnwarHossainSR}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +174,17 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Senior Full Stack Engineer roles:**
+> Full stack engineer with 5+ years of experience building SaaS platforms and web applications with React, Next.js, Node.js and Python. Currently builds enterprise analytics dashboards and the AWS infrastructure behind them, from Terraform environments to CI/CD pipelines. Named Best Employee of the Year 2023 at BJIT Group.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Backend Engineer (Node.js/Python) and Software Engineer (AWS/Serverless) roles:**
+> Backend engineer with 5+ years of experience, specializing in serverless systems on AWS. Builds event-driven microservices in Node.js and Python with Lambda, API Gateway, DynamoDB, SQS and SNS, and designs REST and GraphQL APIs for web and mobile clients. Provisions environments with Terraform and automates releases with GitHub Actions.
+
+**For Cloud/Platform Engineer roles:**
+> Software engineer with 5+ years of experience who builds both applications and the AWS platforms they run on. Provisions environments with Terraform, runs services on Lambda, ECS and Elastic Beanstalk, and built CI/CD pipelines that cut release cycle time by approximately 40%.
+
+**For Video Streaming Engineer roles:**
+> Full stack engineer with 5+ years of experience who designed and deployed a video-on-demand system on AWS Media Services, covering encoding, storage and adaptive streaming. Combines media pipelines with serverless backends in Node.js and Python and React frontends.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
